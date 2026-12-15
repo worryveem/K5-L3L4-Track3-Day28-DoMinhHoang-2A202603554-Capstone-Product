@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Đỗ Minh Hoàng (Solo · 2A202603554)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): HOANG_2A202603554
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đỗ Minh Hoàng | 202603554 | P1 | CP1 `starter/contracts.py`, kiêm P3 `starter/attribution.py` |
+| Đỗ Minh Hoàng | 202603554 | P2 | CP2 `starter/full_chain.py`, CP4 `starter/compare.py`, kiêm P4 `product/*.py` |
+| Đỗ Minh Hoàng | 202603554 | P5 | CP0, CP5 `starter/readiness.py`, `READINESS.md`, CP6 `DEMO_SCRIPT.md`, `REPORT.md` |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
